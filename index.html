@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infográfico: Rubem Mota para Bosch</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap');
+        
+        body { font-family: 'Roboto', sans-serif; }
+        
+        .bosch-gradient {
+            background: linear-gradient(135deg, #003B6A 0%, #005691 100%);
+        }
+        
+        .bosch-red { color: #FE000C; }
+        .bg-bosch-red { background-color: #FE000C; }
+        
+        .card-shadow {
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .card-shadow:hover {
+            transform: translateY(-5px);
+        }
+
+        .medal-icon {
+            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.2));
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header / Hero Section -->
+    <header class="bosch-gradient text-white pt-12 pb-24 px-6 relative overflow-hidden">
+        <div class="absolute top-0 right-0 opacity-10 transform translate-x-1/4 -translate-y-1/4">
+            <i class="fas fa-tools text-9xl"></i>
+        </div>
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <!-- Foto de Perfil -->
+            <div class="mb-6 relative inline-block group">
+                <div class="absolute inset-0 bg-white rounded-full opacity-20 blur-md group-hover:opacity-30 transition"></div>
+                <img src="foto_perfil_254kb.png" alt="Rubem Mota" class="relative w-40 h-40 rounded-full border-4 border-white shadow-2xl mx-auto object-cover z-10">
+            </div>
+
+            <h2 class="text-xl font-light tracking-widest uppercase mb-2">Candidatura Estratégica</h2>
+            <h1 class="text-5xl md:text-6xl font-black mb-4">RUBEM MOTA</h1>
+            <p class="text-2xl font-light text-gray-200">Consultor Técnico de Vendas | Alta Performance</p>
+            <div class="mt-8 inline-block bg-white text-blue-900 px-6 py-2 rounded-full font-bold text-sm shadow-lg">
+                <i class="fas fa-bullseye text-red-600 mr-2"></i> FOCO: Vaga Consultor Técnico Bosch
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 -mt-16 relative z-20 pb-12">
+
+        <!-- O "Match" com a Vaga -->
+        <div class="bg-white rounded-xl shadow-xl p-8 mb-12 border-t-8 border-red-600">
+            <h3 class="text-3xl font-bold text-gray-800 mb-6 text-center">Por que o "Match" é Perfeito?</h3>
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                
+                <!-- Card 1: Setor -->
+                <div class="p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition">
+                    <div class="text-4xl text-blue-900 mb-3"><i class="fas fa-hard-hat"></i></div>
+                    <h4 class="font-bold text-lg mb-2">DNA de Construção & Ferramentas</h4>
+                    <p class="text-sm text-gray-600">Experiência na <strong>CEBRACE</strong> com canais de material de construção e ferragens, falando a língua do cliente Bosch.</p>
+                </div>
+
+                <!-- Card 2: Canal -->
+                <div class="p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition">
+                    <div class="text-4xl text-blue-900 mb-3"><i class="fas fa-network-wired"></i></div>
+                    <h4 class="font-bold text-lg mb-2">Gestão de Distribuidores</h4>
+                    <p class="text-sm text-gray-600">Gestão de <em>dealers</em> na <strong>GM Financial</strong> e 350+ PDVs na <strong>ZEISS</strong>. Mestre em Sell-in e Sell-out.</p>
+                </div>
+
+                <!-- Card 3: Inovação -->
+                <div class="p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition">
+                    <div class="text-4xl text-blue-900 mb-3"><i class="fas fa-chart-line"></i></div>
+                    <h4 class="font-bold text-lg mb-2">Data-Driven Sales</h4>
+                    <p class="text-sm text-gray-600">Graduando em <strong>Ciência de Dados</strong>. Decisões baseadas em KPIs, não em "achismo".</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEÇÃO DESTAQUE: ALTA PERFORMANCE (Solicitação do Usuário) -->
+        <div class="grid md:grid-cols-2 gap-8 mb-12">
+            <!-- Bloco Esquerdo: O Destaque Visual -->
+            <div class="bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-xl shadow-xl p-8 text-white flex flex-col justify-center items-center text-center transform hover:scale-105 transition duration-300">
+                <i class="fas fa-trophy text-6xl mb-4 medal-icon text-yellow-100"></i>
+                <h3 class="text-3xl font-black mb-2">ALTA PERFORMANCE</h3>
+                <p class="text-yellow-100 font-medium mb-6">Resultados Comprovados em Nível Nacional</p>
+                
+                <div class="bg-white/20 backdrop-blur-sm rounded-lg p-4 w-full mb-4 border border-white/30">
+                    <div class="flex items-center justify-center mb-2">
+                        <i class="fas fa-chart-pie text-2xl mr-3"></i>
+                        <span class="text-2xl font-bold">1º LUGAR BRASIL</span>
+                    </div>
+                    <p class="text-sm">Melhor Rentabilidade de Carteira (2020)</p>
+                </div>
+
+                <div class="bg-white/20 backdrop-blur-sm rounded-lg p-4 w-full border border-white/30">
+                    <div class="flex items-center justify-center mb-2">
+                        <i class="fas fa-medal text-2xl mr-3"></i>
+                        <span class="text-2xl font-bold">5 MEDALHAS</span>
+                    </div>
+                    <p class="text-sm">Olimpíadas de Vendas (2021) - Múltiplos KPIs</p>
+                </div>
+            </div>
+
+            <!-- Bloco Direito: Detalhes da Competência -->
+            <div class="bg-white rounded-xl shadow-xl p-8 border-l-8 border-blue-900 flex flex-col justify-center">
+                <h4 class="text-blue-900 font-bold text-xl mb-4 uppercase tracking-wider">Perfil Hunter & Key Account</h4>
+                <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+                    Não apenas gerencio carteiras, eu as transformo. Minha atuação combina a agressividade comercial de um <strong>Hunter</strong> na abertura de novos contratos com a visão estratégica de um <strong>Farmer</strong> na gestão de contas chave.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                        <span class="text-gray-700">Foco total em <strong>Rentabilidade</strong> (não apenas volume).</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                        <span class="text-gray-700">Capacidade de reverter cenários negativos em tempo recorde.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                        <span class="text-gray-700">Consistência premiada em multinacionais.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Linha do Tempo de Resultados -->
+        <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+            <i class="fas fa-history text-red-600 mr-3"></i>
+            Histórico de Impacto
+        </h3>
+        
+        <div class="space-y-6">
+            <!-- Item 1 -->
+            <div class="bg-white rounded-lg p-6 shadow-md border-l-4 border-gray-800 flex flex-col md:flex-row items-center md:items-start gap-4">
+                <div class="bg-gray-100 p-3 rounded-full shrink-0">
+                    <i class="fas fa-car text-gray-700 text-xl"></i>
+                </div>
+                <div class="flex-grow">
+                    <div class="flex justify-between items-center mb-1">
+                        <h4 class="font-bold text-lg text-gray-900">GM FINANCIAL (2025)</h4>
+                        <span class="text-xs font-bold bg-green-100 text-green-800 px-2 py-1 rounded">RECORD</span>
+                    </div>
+                    <p class="text-gray-600">Maior resultado histórico em vendas (volume/receita) da região Centro-Oeste já no 3º mês.</p>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="bg-white rounded-lg p-6 shadow-md border-l-4 border-blue-600 flex flex-col md:flex-row items-center md:items-start gap-4">
+                <div class="bg-blue-50 p-3 rounded-full shrink-0">
+                    <i class="fas fa-building text-blue-600 text-xl"></i>
+                </div>
+                <div class="flex-grow">
+                    <div class="flex justify-between items-center mb-1">
+                        <h4 class="font-bold text-lg text-gray-900">CEBRACE (2024-2025)</h4>
+                        <span class="text-xs font-bold bg-blue-100 text-blue-800 px-2 py-1 rounded">+33% CRESCIMENTO</span>
+                    </div>
+                    <p class="text-gray-600">Salto de R$ 6M para R$ 8M/mês no setor de construção civil/vidros.</p>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="bg-white rounded-lg p-6 shadow-md border-l-4 border-indigo-600 flex flex-col md:flex-row items-center md:items-start gap-4">
+                <div class="bg-indigo-50 p-3 rounded-full shrink-0">
+                    <i class="fas fa-eye text-indigo-600 text-xl"></i>
+                </div>
+                <div class="flex-grow">
+                    <div class="flex justify-between items-center mb-1">
+                        <h4 class="font-bold text-lg text-gray-900">ZEISS GROUP (2022-2024)</h4>
+                        <span class="text-xs font-bold bg-indigo-100 text-indigo-800 px-2 py-1 rounded">MARKET SHARE</span>
+                    </div>
+                    <p class="text-gray-600">Recuperação total de share em 2 meses e recorde de faturamento (R$ 1.8M).</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer / CTA -->
+        <div class="mt-12 bg-gray-800 rounded-xl p-8 text-center text-white">
+            <h3 class="text-2xl font-bold mb-2">Pronto para gerar resultados na Bosch</h3>
+            <p class="text-gray-400 mb-6">Disponibilidade total e imediata para mudança (PR, SC, RS).</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="mailto:rubem.mota@icloud.com" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full transition shadow-lg flex items-center justify-center">
+                    <i class="fas fa-envelope mr-2"></i> Agendar Entrevista
+                </a>
+                <a href="https://linkedin.com/in/byrubem" target="_blank" class="bg-blue-700 hover:bg-blue-800 text-white font-bold py-3 px-8 rounded-full transition shadow-lg flex items-center justify-center">
+                    <i class="fab fa-linkedin mr-2"></i> Ver LinkedIn
+                </a>
+            </div>
+        </div>
+
+    </main>
+    
+    <footer class="text-center text-gray-400 text-sm py-8">
+        <p>© 2026 Rubem Mota - Perfil Profissional Otimizado</p>
+    </footer>
+
+</body>
+</html>
